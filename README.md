@@ -1,2 +1,3 @@
-# Active-Directory-security-hardenin
-Small-scale Active Directory security hardening lab with GPO-based hardening, account policies, and test validation for a portfolio-ready blue team project.
+***Active-Directory-security-hardening***
+Small-scale Active Directory security hardening lab with GPO-based hardening, using 1 domain controller and 1 domain-joined clients.
+

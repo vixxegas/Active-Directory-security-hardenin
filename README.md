@@ -40,11 +40,8 @@ This project demonstrates the design and implementation of an Active Directory l
 
 ## User Accounts
 
-Example user accounts created in the lab:
-
-- alice.user — standard user
-- bob.user — standard user
-- sam.admin — administrative account
+1 user
+1 admin user (only access to active directory)
 
 ## Security Controls Implemented
 
